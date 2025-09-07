@@ -1,0 +1,35 @@
+.demo{
+    color:red;
+}
+.test{
+    color: blueviolet;
+}
+
+
+
+@media only screen and (max-width: 600px) 
+.demo{
+    color:rgb(131, 110, 198);
+}
+
+.test{
+    color: red;
+}
+.card-container{
+    display: block;
+}
+.card{
+    margin-bottom: 15px;
+}
+.card-container {
+    display: flex;
+    gap:15px;
+    padding: 10px;
+}
+.card{
+    flex: 1;
+    background-color: lightblue !important;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
